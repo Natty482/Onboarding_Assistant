@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf8f4"><meta name="description" content="入职小伴，陪你从容开启新工作。入职材料、报到流程、办公问题，随时问我。">
+  <title>入职小伴 · 新的开始，有我陪你</title>
+  <link rel="stylesheet" href="/styles.css"><script src="/state.js" defer></script><script src="/app.js" defer></script>
+</head>
+<body>
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg"><defs>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 2c0 7-3 10-10 10 7 0 10 3 10 10 0-7 3-10 10-10-7 0-10-3-10-10Z"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 1-8 8H4l1-5a8 8 0 1 1 15-3Z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7M12 5v14"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M19 4C8 2 2 9 7 16s15 1 12-12ZM5 21 15 9"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="14" rx="3"/><path d="M8 7V5a4 4 0 0 1 8 0v2M4 12h16M10 12v3h4v-3"/></symbol>
+  <symbol id="map" viewBox="0 0 24 24"><path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2ZM9 3v15M15 6v15"/></symbol>
+  <symbol id="screen" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M8 21h8M12 16v5M8 8l-2 2 2 2M16 8l2 2-2 2"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="trash" viewBox="0 0 24 24"><path d="M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7M14 10v7"/></symbol>
+</defs></svg>
+<button id="scrim" class="scrim" aria-label="关闭会话菜单" hidden></button>
+<aside class="sidebar" id="sidebar">
+  <a href="/" class="brand"><span class="brand-mark"><svg><use href="#spark"/></svg></span><span>入职小伴<small>ONBOARDING BUDDY</small></span></a>
+  <button id="new-chat" class="new-chat"><svg><use href="#plus"/></svg>开启新对话<span>＋</span></button>
+  <div class="history-heading">我的对话 <span>仅保存在本机</span></div>
+  <nav id="history" aria-label="历史会话"></nav>
+  <div class="sidebar-bottom">
+    <div class="side-note"><svg><use href="#leaf"/></svg><p>每一个新的开始，<br>都值得被好好陪伴。</p><span class="note-line"></span></div>
+    <button id="clear-history" class="clear-history"><svg><use href="#trash"/></svg>清空本机对话</button>
+    <div class="profile"><span class="profile-avatar">你</span><div>今天，也向前一步<small>你的专属入职旅程</small></div><span class="profile-dot"></span></div>
+  </div>
+</aside>
+<main>
+  <header class="topbar"><div><button id="menu-button" class="icon-button mobile-only" aria-label="打开会话菜单" aria-expanded="false"><svg><use href="#menu"/></svg></button><span>你的入职陪伴助手</span><span class="header-divider"></span><span class="header-sub">把陌生，慢慢变成熟悉</span></div><span class="demo-badge"><i></i>产品体验 Demo</span></header>
+  <section id="scroll-area" class="scroll-area">
+    <div id="welcome" class="welcome">
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 380 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="193" cy="191" rx="144" ry="15" fill="#e7e0d2" opacity=".5"/>
+          <path d="M80 150a107 107 0 0 1 214 0" fill="#f0e9db"/>
+          <path d="M102 148a85 85 0 0 1 170 0" stroke="#e6d6bd" stroke-width="1" stroke-dasharray="4 5"/>
+          <circle cx="261" cy="49" r="16" fill="#ecc77b"/><path d="m261 22 0-7m26 34h8m-16-19 5-5m-45 5-5-5" stroke="#d9b86f" stroke-width="2" stroke-linecap="round"/>
+          <rect x="116" y="71" width="126" height="116" rx="14" transform="rotate(-8 116 71)" fill="#c7c7a5"/>
+          <rect x="122" y="64" width="120" height="122" rx="12" transform="rotate(-8 122 64)" fill="#fefdf8" stroke="#dfd9cb"/>
+          <path d="m144 86 54-8m-51 20 72-10" stroke="#d7d8c3" stroke-width="5" stroke-linecap="round"/>
+          <rect x="133" y="112" width="124" height="77" rx="12" fill="#c57350"/>
+          <path d="M133 124a12 12 0 0 1 12-12h99a12 12 0 0 1 12 12v13c-34 17-88 17-123 0Z" fill="#d88962"/>
+          <path d="M174 112v-10a9 9 0 0 1 9-9h22a9 9 0 0 1 9 9v10" stroke="#b56b49" stroke-width="7"/>
+          <rect x="187" y="136" width="14" height="18" rx="4" fill="#f6dc9e"/><circle cx="194" cy="143" r="2" fill="#b57a48"/>
+          <path d="M289 165c-4-28-7-57 4-79" stroke="#79866b" stroke-width="3"/>
+          <path d="M289 135c-27 0-31-19-28-26 21-2 30 10 28 26ZM288 114c-1-26 17-38 29-35 3 23-13 36-29 35ZM291 151c11-25 30-27 38-20-6 19-21 25-38 20Z" fill="#929f7c"/>
+          <path d="M273 158h35l-5 29a8 8 0 0 1-8 7h-10a8 8 0 0 1-8-7Z" fill="#e4c7a3"/>
+          <rect x="72" y="154" width="33" height="36" rx="7" fill="#f8f1dd"/><path d="M104 161h5a9 9 0 0 1 0 18h-5" stroke="#e0d4b8" stroke-width="4"/>
+          <path d="M84 143c-9-10 5-12-1-23" stroke="#b8b29e" stroke-width="2" stroke-linecap="round"/>
+          <path d="m68 91 3-9 3 9 9 3-9 3-3 9-3-9-9-3Z" fill="#d8ac78"/>
+        </svg>
+        <span class="art-label">HELLO, NEW CHAPTER</span>
+      </div>
+      <div class="eyebrow"><span></span> 新的开始，有我陪你 <span></span></div>
+      <h1>入职第一步，<em>从容一点。</em></h1>
+      <p class="hero-description">你好，我是入职小伴。<br>从材料准备到融入团队，把你的入职疑问交给我。</p>
+      <div class="suggestions-title">不知道从哪里开始？试着问问 <span>↙</span></div>
+      <div class="suggestions">
+        <button class="suggestion" data-question="我下周入职，需要准备哪些材料？"><span class="card-icon peach"><svg><use href="#bag"/></svg></span><strong>入职前，准备什么？</strong><span>理清材料，让第一天少些慌张</span><svg class="card-arrow"><use href="#chevron"/></svg></button>
+        <button class="suggestion" data-question="入职第一天的报到流程是什么？"><span class="card-icon green"><svg><use href="#map"/></svg></span><strong>第一天，如何报到？</strong><span>了解流程，安心开启新旅程</span><svg class="card-arrow"><use href="#chevron"/></svg></button>
+        <button class="suggestion" data-question="我的 OA 账号登录不了，该怎么办？"><span class="card-icon gold"><svg><use href="#screen"/></svg></span><strong>办公遇到小问题？</strong><span>账号、系统，一起找到下一步</span><svg class="card-arrow"><use href="#chevron"/></svg></button>
+      </div>
+      <p class="welcome-foot"><svg><use href="#leaf"/></svg>不用一次问清楚，我们可以慢慢聊。</p>
+    </div>
+    <div id="messages" class="messages" aria-live="polite" aria-relevant="additions" hidden></div>
+  </section>
+  <div class="composer-area"><div id="notice" class="notice" role="status" hidden></div><form id="composer" class="composer"><label class="sr-only" for="message-input">你的入职问题</label><textarea id="message-input" rows="1" maxlength="2000" placeholder="说说你的入职疑问吧…" autofocus></textarea><div class="composer-bottom"><span><svg><use href="#spark"/></svg><span id="input-hint">每一个小问题，都值得认真回答</span></span><div><span id="char-count">0 / 2000</span><button id="send" type="submit" aria-label="发送消息" disabled><svg><use href="#arrow"/></svg></button></div></div></form><p class="privacy-note">演示项目，请勿输入真实个人敏感信息 <span>·</span> 回复仅供参考，具体事项请向 HR / IT 确认</p></div>
+</main>
+<dialog id="clear-dialog"><span class="dialog-icon"><svg><use href="#leaf"/></svg></span><h2>给对话留一个新的开始？</h2><p>这会清空当前浏览器中的所有对话记录。<br>不会删除 Coze 服务端的历史记录。</p><div><button id="cancel-clear" class="secondary">再想想</button><button id="confirm-clear" class="primary">清空本机记录</button></div></dialog>
+</body></html>

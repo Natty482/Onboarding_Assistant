@@ -1,0 +1,116 @@
+[
+  {
+    "id": "employee",
+    "name": "查询员工信息",
+    "description": "从本地数据查询或计算查询员工信息。",
+    "enabled": true,
+    "data_source": "employees.json",
+    "parameters": [
+      {
+        "name": "employee_id",
+        "type": "string",
+        "required": true,
+        "description": "当前模拟员工编号"
+      }
+    ]
+  },
+  {
+    "id": "tasks",
+    "name": "查询入职任务",
+    "description": "从本地数据查询或计算查询入职任务。",
+    "enabled": true,
+    "data_source": "onboarding_tasks.json",
+    "parameters": [
+      {
+        "name": "employee_id",
+        "type": "string",
+        "required": true,
+        "description": "当前模拟员工编号"
+      },
+      {
+        "name": "query",
+        "type": "string",
+        "required": false,
+        "description": "任务主题关键词"
+      }
+    ]
+  },
+  {
+    "id": "contacts",
+    "name": "查询公司联系人",
+    "description": "从本地数据查询或计算查询公司联系人。",
+    "enabled": true,
+    "data_source": "contacts.json",
+    "parameters": [
+      {
+        "name": "employee_id",
+        "type": "string",
+        "required": true,
+        "description": "当前模拟员工编号"
+      },
+      {
+        "name": "role",
+        "type": "string",
+        "required": false,
+        "description": "联系人角色，如 IT 服务台"
+      }
+    ]
+  },
+  {
+    "id": "policies",
+    "name": "查询制度知识库",
+    "description": "从本地数据查询或计算查询制度知识库。",
+    "enabled": true,
+    "data_source": "policies.json",
+    "parameters": [
+      {
+        "name": "employee_id",
+        "type": "string",
+        "required": true,
+        "description": "当前模拟员工编号"
+      },
+      {
+        "name": "query",
+        "type": "string",
+        "required": false,
+        "description": "制度关键词"
+      },
+      {
+        "name": "version",
+        "type": "string",
+        "required": false,
+        "description": "指定制度版本"
+      }
+    ]
+  },
+  {
+    "id": "trainings",
+    "name": "查询培训计划",
+    "description": "从本地数据查询或计算查询培训计划。",
+    "enabled": true,
+    "data_source": "trainings.json",
+    "parameters": [
+      {
+        "name": "employee_id",
+        "type": "string",
+        "required": true,
+        "description": "当前模拟员工编号"
+      }
+    ]
+  },
+  {
+    "id": "status",
+    "name": "入职任务状态计算",
+    "description": "从本地数据查询或计算入职任务状态计算。",
+    "enabled": true,
+    "data_source": "onboarding_tasks.json",
+    "parameters": [
+      {
+        "name": "employee_id",
+        "type": "string",
+        "required": true,
+        "description": "当前模拟员工编号"
+      }
+    ]
+  }
+]

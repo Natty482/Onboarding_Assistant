@@ -1,0 +1,170 @@
+[
+  {
+    "employee_id": "E001",
+    "name": "林晓",
+    "department": "产品部",
+    "position": "AI产品经理",
+    "onboarding_date": "2026-12-09",
+    "onboarding_stage": "day_1",
+    "manager": "叶青",
+    "hr_contact": "何佳",
+    "completed_task_ids": [
+      "T001"
+    ],
+    "account_status": "已激活",
+    "device_status": "已领取",
+    "access_status": "已开通"
+  },
+  {
+    "employee_id": "E002",
+    "name": "周宁",
+    "department": "研发部",
+    "position": "前端工程师",
+    "onboarding_date": "2026-12-10",
+    "onboarding_stage": "week_1",
+    "manager": "宋远",
+    "hr_contact": "何佳",
+    "completed_task_ids": [
+      "T001",
+      "T002"
+    ],
+    "account_status": "待激活",
+    "device_status": "已领取",
+    "access_status": "待开通"
+  },
+  {
+    "employee_id": "E003",
+    "name": "陈悦",
+    "department": "设计部",
+    "position": "UX设计师",
+    "onboarding_date": "2026-12-11",
+    "onboarding_stage": "month_1",
+    "manager": "沈知",
+    "hr_contact": "何佳",
+    "completed_task_ids": [
+      "T001",
+      "T002",
+      "T003"
+    ],
+    "account_status": "已激活",
+    "device_status": "待领取",
+    "access_status": "已开通"
+  },
+  {
+    "employee_id": "E004",
+    "name": "王晨",
+    "department": "市场部",
+    "position": "市场专员",
+    "onboarding_date": "2026-12-12",
+    "onboarding_stage": "month_3",
+    "manager": "程朗",
+    "hr_contact": "何佳",
+    "completed_task_ids": [
+      "T001",
+      "T002",
+      "T003",
+      "T004"
+    ],
+    "account_status": "待激活",
+    "device_status": "已领取",
+    "access_status": "待开通"
+  },
+  {
+    "employee_id": "E005",
+    "name": "李想",
+    "department": "运营部",
+    "position": "运营经理",
+    "onboarding_date": "2026-12-13",
+    "onboarding_stage": "day_1",
+    "manager": "姜禾",
+    "hr_contact": "何佳",
+    "completed_task_ids": [],
+    "account_status": "已激活",
+    "device_status": "已领取",
+    "access_status": "已开通"
+  },
+  {
+    "employee_id": "E006",
+    "name": "赵敏",
+    "department": "销售部",
+    "position": "销售顾问",
+    "onboarding_date": "2026-12-14",
+    "onboarding_stage": "week_1",
+    "manager": "陆川",
+    "hr_contact": "何佳",
+    "completed_task_ids": [
+      "T001"
+    ],
+    "account_status": "待激活",
+    "device_status": "待领取",
+    "access_status": "待开通"
+  },
+  {
+    "employee_id": "E007",
+    "name": "孙浩",
+    "department": "人力资源部",
+    "position": "HR专员",
+    "onboarding_date": "2026-12-15",
+    "onboarding_stage": "month_1",
+    "manager": "莫凡",
+    "hr_contact": "何佳",
+    "completed_task_ids": [
+      "T001",
+      "T002"
+    ],
+    "account_status": "已激活",
+    "device_status": "已领取",
+    "access_status": "已开通"
+  },
+  {
+    "employee_id": "E008",
+    "name": "吴桐",
+    "department": "财务部",
+    "position": "财务分析师",
+    "onboarding_date": "2026-12-16",
+    "onboarding_stage": "month_3",
+    "manager": "丁予",
+    "hr_contact": "何佳",
+    "completed_task_ids": [
+      "T001",
+      "T002",
+      "T003"
+    ],
+    "account_status": "待激活",
+    "device_status": "已领取",
+    "access_status": "待开通"
+  },
+  {
+    "employee_id": "E009",
+    "name": "郑一",
+    "department": "客户成功部",
+    "position": "客户成功经理",
+    "onboarding_date": "2026-12-17",
+    "onboarding_stage": "day_1",
+    "manager": "柏舟",
+    "hr_contact": "何佳",
+    "completed_task_ids": [
+      "T001",
+      "T002",
+      "T003",
+      "T004"
+    ],
+    "account_status": "已激活",
+    "device_status": "待领取",
+    "access_status": "已开通"
+  },
+  {
+    "employee_id": "E010",
+    "name": "许安",
+    "department": "数据部",
+    "position": "数据分析师",
+    "onboarding_date": "2026-12-18",
+    "onboarding_stage": "week_1",
+    "manager": "黎明",
+    "hr_contact": "何佳",
+    "completed_task_ids": [],
+    "account_status": "待激活",
+    "device_status": "已领取",
+    "access_status": "待开通"
+  }
+]

@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: onboarding-buddy
+    rootDir: assistant
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.9
+      - key: APP_ENV
+        value: production
+      - key: WORKFLOW_ID
+        sync: false
+      - key: COZE_ANSWER_NODE_IDS
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: COZE_API_TOKEN
+        sync: false
+      - key: UPSTASH_REDIS_REST_URL
+        sync: false
+      - key: UPSTASH_REDIS_REST_TOKEN
+        sync: false
+      - key: GLOBAL_DAILY_LIMIT
+        value: '100'
+      - key: VISITOR_DAILY_LIMIT
+        value: '20'
+      - key: MIN_INTERVAL_SECONDS
+        value: '8'

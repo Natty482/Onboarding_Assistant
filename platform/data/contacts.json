@@ -1,0 +1,189 @@
+[
+  {
+    "contact_id": "C001",
+    "name": "何佳",
+    "role": "HR 对接人",
+    "department": "人力资源部",
+    "email": "hr@demo.example",
+    "business_phone": "分机 8001",
+    "accessible_departments": [
+      "全部"
+    ]
+  },
+  {
+    "contact_id": "C002",
+    "name": "唐杰",
+    "role": "IT 服务台",
+    "department": "信息技术部",
+    "email": "it@demo.example",
+    "business_phone": "分机 8002",
+    "accessible_departments": [
+      "全部"
+    ]
+  },
+  {
+    "contact_id": "C003",
+    "name": "顾晨",
+    "role": "行政",
+    "department": "行政部",
+    "email": "admin@demo.example",
+    "business_phone": "分机 8003",
+    "accessible_departments": [
+      "全部"
+    ]
+  },
+  {
+    "contact_id": "C004",
+    "name": "罗文",
+    "role": "培训负责人",
+    "department": "人力资源部",
+    "email": "training@demo.example",
+    "business_phone": "分机 8004",
+    "accessible_departments": [
+      "全部"
+    ]
+  },
+  {
+    "contact_id": "C005",
+    "name": "秦思",
+    "role": "财务负责人",
+    "department": "财务部",
+    "email": "finance@demo.example",
+    "business_phone": "分机 8005",
+    "accessible_departments": [
+      "全部"
+    ]
+  },
+  {
+    "contact_id": "C006",
+    "name": "陶然",
+    "role": "信息安全负责人",
+    "department": "信息技术部",
+    "email": "security@demo.example",
+    "business_phone": "分机 8006",
+    "accessible_departments": [
+      "全部"
+    ]
+  },
+  {
+    "contact_id": "C007",
+    "name": "方舟",
+    "role": "部门负责人",
+    "department": "产品部",
+    "email": "product@demo.example",
+    "business_phone": "分机 8007",
+    "accessible_departments": [
+      "产品部"
+    ]
+  },
+  {
+    "contact_id": "C008",
+    "name": "叶青",
+    "role": "直属领导",
+    "department": "产品部",
+    "email": "manager@demo.example",
+    "business_phone": "分机 8008",
+    "accessible_departments": [
+      "产品部"
+    ]
+  },
+  {
+    "contact_id": "C009",
+    "name": "宋远",
+    "role": "直属领导",
+    "department": "研发部",
+    "email": "manager9@demo.example",
+    "business_phone": "分机 8009",
+    "accessible_departments": [
+      "研发部"
+    ]
+  },
+  {
+    "contact_id": "C010",
+    "name": "沈知",
+    "role": "直属领导",
+    "department": "设计部",
+    "email": "manager10@demo.example",
+    "business_phone": "分机 8010",
+    "accessible_departments": [
+      "设计部"
+    ]
+  },
+  {
+    "contact_id": "C011",
+    "name": "程朗",
+    "role": "直属领导",
+    "department": "市场部",
+    "email": "manager11@demo.example",
+    "business_phone": "分机 8011",
+    "accessible_departments": [
+      "市场部"
+    ]
+  },
+  {
+    "contact_id": "C012",
+    "name": "姜禾",
+    "role": "直属领导",
+    "department": "运营部",
+    "email": "manager12@demo.example",
+    "business_phone": "分机 8012",
+    "accessible_departments": [
+      "运营部"
+    ]
+  },
+  {
+    "contact_id": "C013",
+    "name": "陆川",
+    "role": "直属领导",
+    "department": "销售部",
+    "email": "manager13@demo.example",
+    "business_phone": "分机 8013",
+    "accessible_departments": [
+      "销售部"
+    ]
+  },
+  {
+    "contact_id": "C014",
+    "name": "莫凡",
+    "role": "直属领导",
+    "department": "人力资源部",
+    "email": "manager14@demo.example",
+    "business_phone": "分机 8014",
+    "accessible_departments": [
+      "人力资源部"
+    ]
+  },
+  {
+    "contact_id": "C015",
+    "name": "丁予",
+    "role": "直属领导",
+    "department": "财务部",
+    "email": "manager15@demo.example",
+    "business_phone": "分机 8015",
+    "accessible_departments": [
+      "财务部"
+    ]
+  },
+  {
+    "contact_id": "C016",
+    "name": "柏舟",
+    "role": "直属领导",
+    "department": "客户成功部",
+    "email": "manager16@demo.example",
+    "business_phone": "分机 8016",
+    "accessible_departments": [
+      "客户成功部"
+    ]
+  },
+  {
+    "contact_id": "C017",
+    "name": "黎明",
+    "role": "直属领导",
+    "department": "数据部",
+    "email": "manager17@demo.example",
+    "business_phone": "分机 8017",
+    "accessible_departments": [
+      "数据部"
+    ]
+  }
+]

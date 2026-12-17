@@ -1,0 +1,2 @@
+import {NextRequest,NextResponse} from 'next/server';import {execute} from '@/lib/engine';
+export async function POST(request:NextRequest){try{const body=await request.json() as {question?:string;employee_id?:string};if(!body.question?.trim()||!body.employee_id)return NextResponse.json({error:'请选择员工并输入问题'},{status:400});return NextResponse.json(await execute(body.question.trim(),body.employee_id));}catch(error){return NextResponse.json({error:error instanceof Error?error.message:String(error)},{status:400});}}

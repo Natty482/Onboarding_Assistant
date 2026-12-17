@@ -1,0 +1,76 @@
+[
+  {
+    "training_id": "R001",
+    "name": "新员工通用培训",
+    "type": "通用培训",
+    "department": "全部",
+    "position": "全部",
+    "time": "入职首周",
+    "owner": "培训负责人",
+    "format": "线上课程",
+    "required": true,
+    "completed_employee_ids": [
+      "E002"
+    ]
+  },
+  {
+    "training_id": "R002",
+    "name": "信息安全基础培训",
+    "type": "信息安全培训",
+    "department": "全部",
+    "position": "全部",
+    "time": "入职首周",
+    "owner": "培训负责人",
+    "format": "线下讲解",
+    "required": true,
+    "completed_employee_ids": []
+  },
+  {
+    "training_id": "R003",
+    "name": "企业文化与价值观",
+    "type": "企业文化培训",
+    "department": "全部",
+    "position": "全部",
+    "time": "入职首周",
+    "owner": "培训负责人",
+    "format": "线上课程",
+    "required": true,
+    "completed_employee_ids": []
+  },
+  {
+    "training_id": "R004",
+    "name": "岗位职责与流程",
+    "type": "岗位培训",
+    "department": "全部",
+    "position": "全部",
+    "time": "入职首月",
+    "owner": "培训负责人",
+    "format": "线下讲解",
+    "required": true,
+    "completed_employee_ids": []
+  },
+  {
+    "training_id": "R005",
+    "name": "产品与客户介绍",
+    "type": "产品培训",
+    "department": "全部",
+    "position": "全部",
+    "time": "入职首月",
+    "owner": "培训负责人",
+    "format": "线上课程",
+    "required": false,
+    "completed_employee_ids": []
+  },
+  {
+    "training_id": "R006",
+    "name": "部门业务实践",
+    "type": "部门业务培训",
+    "department": "全部",
+    "position": "全部",
+    "time": "入职首月",
+    "owner": "培训负责人",
+    "format": "线下讲解",
+    "required": false,
+    "completed_employee_ids": []
+  }
+]
